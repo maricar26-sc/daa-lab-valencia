@@ -21,5 +21,7 @@ Explain the bug. Which test failed, and why?
 
 Reflection
 1. Which part of today's lab was the hardest? What did you do when you got stuck?
-- 
+- The hardest part was Part 5, especially tracing binary search by hand, because it was easy to lose track of low, high, and mid. When I got stuck, I wrote out the values after each loop step and checked them against the code output.
+
 3. In your own words, why do we count steps instead of only timing our programs?
+- I count steps because running time changes with the computer, its load, and the Python version, but the number of steps stays the same everywhere. Step counts show how an algorithm grows as n gets bigger, so we can compare algorithms fairly
